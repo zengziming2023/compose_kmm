@@ -1,0 +1,5 @@
+package com.hele.compose_kmm
+
+import androidx.compose.ui.window.ComposeUIViewController
+
+fun MainViewController() = ComposeUIViewController { App() }
